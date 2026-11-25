@@ -1,13 +1,13 @@
 {
-"guncelleme": "2026-11-22T15:29Z",
-"son_tarih": "2026-11-18",
+"guncelleme": "2026-11-25T18:04Z",
+"son_tarih": "2026-11-24",
 "son_kaynak": "on",
 "ilk_tarih": "1981-09-01",
 "normal_donemi": "1991–2020",
 "tum_kiyi": {
 "nokta_sayisi": 41,
-"anomali": 0.72,
-"normalden_sicak": 41,
+"anomali": 0.63,
+"normalden_sicak": 40,
 "egilim": {
 "egim": 0.45,
 "alt": 0.36,
@@ -68,7 +68,7 @@
 "denizler": {
 "Karadeniz": {
 "nokta_sayisi": 15,
-"anomali": 0.89,
+"anomali": 0.99,
 "normalden_sicak": 15,
 "egilim": {
 "egim": 0.53,
@@ -129,7 +129,7 @@
 },
 "Marmara": {
 "nokta_sayisi": 5,
-"anomali": 0.83,
+"anomali": 1.15,
 "normalden_sicak": 5,
 "egilim": {
 "egim": 0.5,
@@ -190,8 +190,8 @@
 },
 "Ege": {
 "nokta_sayisi": 10,
-"anomali": 0.72,
-"normalden_sicak": 10,
+"anomali": 0.3,
+"normalden_sicak": 9,
 "egilim": {
 "egim": 0.37,
 "alt": 0.29,
@@ -251,7 +251,7 @@
 },
 "Akdeniz": {
 "nokta_sayisi": 11,
-"anomali": 0.44,
+"anomali": 0.21,
 "normalden_sicak": 11,
 "egilim": {
 "egim": 0.38,
@@ -322,20 +322,20 @@
 "hucre_boylam": 28.125,
 "uzaklik_km": 11.2,
 "hucre_yon": "doğu",
-"bugun": 15.84,
-"normal": 14.24,
-"anomali": 1.6,
-"normal_p10": 12.56,
-"normal_p90": 16.04,
-"sira": 7,
+"bugun": 14.83,
+"normal": 13.43,
+"anomali": 1.4,
+"normal_p10": 11.9,
+"normal_p90": 14.75,
+"sira": 8,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 17.86
+"yil": 2019,
+"deger": 16.59
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 9.71
+"deger": 9.83
 },
 "egilim": {
 "egim": 0.5,
@@ -358,20 +358,20 @@
 "hucre_boylam": 29.125,
 "uzaklik_km": 16.4,
 "hucre_yon": "kuzeydoğu",
-"bugun": 15.61,
-"normal": 14.46,
-"anomali": 1.15,
-"normal_p10": 12.72,
-"normal_p90": 16.08,
+"bugun": 15.07,
+"normal": 13.65,
+"anomali": 1.42,
+"normal_p10": 11.97,
+"normal_p90": 15.38,
 "sira": 9,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2019,
-"deger": 17.7
+"deger": 16.98
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 10.27
+"deger": 10.36
 },
 "egilim": {
 "egim": 0.51,
@@ -394,20 +394,20 @@
 "hucre_boylam": 29.625,
 "uzaklik_km": 21.7,
 "hucre_yon": "kuzey",
-"bugun": 15.61,
-"normal": 14.57,
-"anomali": 1.04,
-"normal_p10": 12.95,
-"normal_p90": 16.19,
+"bugun": 15.07,
+"normal": 13.75,
+"anomali": 1.32,
+"normal_p10": 12.1,
+"normal_p90": 15.44,
 "sira": 9,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2025,
-"deger": 17.84
+"deger": 17.21
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 10.81
+"deger": 10.13
 },
 "egilim": {
 "egim": 0.51,
@@ -430,20 +430,20 @@
 "hucre_boylam": 30.625,
 "uzaklik_km": 6.1,
 "hucre_yon": "kuzeybatı",
-"bugun": 16.17,
-"normal": 15.04,
-"anomali": 1.13,
-"normal_p10": 13.54,
-"normal_p90": 16.49,
-"sira": 9,
+"bugun": 15.23,
+"normal": 14.27,
+"anomali": 0.96,
+"normal_p10": 12.81,
+"normal_p90": 15.66,
+"sira": 10,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 18.52
+"yil": 2019,
+"deger": 17.2
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 11.4
+"deger": 10.16
 },
 "egilim": {
 "egim": 0.5,
@@ -466,20 +466,20 @@
 "hucre_boylam": 31.625,
 "uzaklik_km": 16.7,
 "hucre_yon": "güneybatı",
-"bugun": 16.18,
-"normal": 15.04,
-"anomali": 1.14,
-"normal_p10": 13.51,
-"normal_p90": 16.48,
-"sira": 8,
+"bugun": 15.62,
+"normal": 14.32,
+"anomali": 1.3,
+"normal_p10": 12.67,
+"normal_p90": 15.76,
+"sira": 6,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 18.46
+"yil": 2024,
+"deger": 16.89
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 11.16
+"deger": 10.51
 },
 "egilim": {
 "egim": 0.5,
@@ -502,20 +502,20 @@
 "hucre_boylam": 32.375,
 "uzaklik_km": 14.0,
 "hucre_yon": "kuzey",
-"bugun": 15.44,
-"normal": 15.02,
-"anomali": 0.42,
-"normal_p10": 13.54,
-"normal_p90": 16.47,
-"sira": 17,
+"bugun": 14.63,
+"normal": 14.22,
+"anomali": 0.41,
+"normal_p10": 12.51,
+"normal_p90": 15.6,
+"sira": 15,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 18.32
+"yil": 2025,
+"deger": 16.75
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 11.13
+"deger": 11.31
 },
 "egilim": {
 "egim": 0.49,
@@ -538,20 +538,20 @@
 "hucre_boylam": 33.875,
 "uzaklik_km": 18.7,
 "hucre_yon": "kuzeydoğu",
-"bugun": 15.37,
-"normal": 15.1,
-"anomali": 0.27,
-"normal_p10": 13.7,
-"normal_p90": 16.37,
-"sira": 18,
+"bugun": 14.59,
+"normal": 14.39,
+"anomali": 0.2,
+"normal_p10": 12.99,
+"normal_p90": 15.69,
+"sira": 23,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 18.26
+"deger": 16.98
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 11.36
+"deger": 11.41
 },
 "egilim": {
 "egim": 0.51,
@@ -574,20 +574,20 @@
 "hucre_boylam": 35.125,
 "uzaklik_km": 10.8,
 "hucre_yon": "kuzey",
-"bugun": 16.05,
-"normal": 15.03,
-"anomali": 1.02,
-"normal_p10": 13.69,
-"normal_p90": 16.21,
-"sira": 8,
+"bugun": 15.03,
+"normal": 14.41,
+"anomali": 0.62,
+"normal_p10": 12.92,
+"normal_p90": 15.51,
+"sira": 12,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 17.62
+"deger": 16.95
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 11.37
+"deger": 11.45
 },
 "egilim": {
 "egim": 0.56,
@@ -610,20 +610,20 @@
 "hucre_boylam": 36.375,
 "uzaklik_km": 10.2,
 "hucre_yon": "kuzey",
-"bugun": 16.34,
-"normal": 15.37,
-"anomali": 0.97,
-"normal_p10": 14.1,
-"normal_p90": 16.67,
+"bugun": 15.36,
+"normal": 14.65,
+"anomali": 0.71,
+"normal_p10": 13.12,
+"normal_p90": 16.0,
 "sira": 9,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 18.08
+"yil": 2024,
+"deger": 16.75
 },
 "en_soguk": {
 "yil": 1993,
-"deger": 12.05
+"deger": 11.95
 },
 "egilim": {
 "egim": 0.57,
@@ -646,20 +646,20 @@
 "hucre_boylam": 37.375,
 "uzaklik_km": 7.1,
 "hucre_yon": "doğu",
-"bugun": 16.49,
-"normal": 15.53,
-"anomali": 0.96,
-"normal_p10": 14.12,
-"normal_p90": 16.95,
-"sira": 11,
+"bugun": 15.91,
+"normal": 14.86,
+"anomali": 1.05,
+"normal_p10": 13.45,
+"normal_p90": 16.21,
+"sira": 6,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 17.86
+"yil": 2024,
+"deger": 16.98
 },
 "en_soguk": {
 "yil": 1993,
-"deger": 11.9
+"deger": 11.83
 },
 "egilim": {
 "egim": 0.55,
@@ -682,20 +682,20 @@
 "hucre_boylam": 37.875,
 "uzaklik_km": 16.1,
 "hucre_yon": "kuzey",
-"bugun": 16.48,
-"normal": 15.56,
-"anomali": 0.92,
-"normal_p10": 14.1,
-"normal_p90": 16.95,
-"sira": 9,
+"bugun": 16.08,
+"normal": 14.91,
+"anomali": 1.17,
+"normal_p10": 13.5,
+"normal_p90": 16.38,
+"sira": 8,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 17.79
+"deger": 17.05
 },
 "en_soguk": {
 "yil": 1993,
-"deger": 11.87
+"deger": 11.37
 },
 "egilim": {
 "egim": 0.55,
@@ -718,20 +718,20 @@
 "hucre_boylam": 38.375,
 "uzaklik_km": 22.8,
 "hucre_yon": "kuzey",
-"bugun": 16.68,
-"normal": 15.62,
-"anomali": 1.06,
-"normal_p10": 14.27,
-"normal_p90": 16.97,
-"sira": 10,
+"bugun": 16.44,
+"normal": 14.96,
+"anomali": 1.48,
+"normal_p10": 13.64,
+"normal_p90": 16.44,
+"sira": 6,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 17.99
+"deger": 17.04
 },
 "en_soguk": {
 "yil": 1993,
-"deger": 12.14
+"deger": 11.42
 },
 "egilim": {
 "egim": 0.54,
@@ -754,20 +754,20 @@
 "hucre_boylam": 39.625,
 "uzaklik_km": 16.0,
 "hucre_yon": "kuzeybatı",
-"bugun": 16.79,
-"normal": 15.99,
-"anomali": 0.8,
-"normal_p10": 14.44,
-"normal_p90": 17.38,
-"sira": 12,
+"bugun": 17.01,
+"normal": 15.25,
+"anomali": 1.76,
+"normal_p10": 13.39,
+"normal_p90": 16.69,
+"sira": 5,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2019,
-"deger": 18.34
+"yil": 2020,
+"deger": 17.5
 },
 "en_soguk": {
 "yil": 1993,
-"deger": 12.7
+"deger": 11.67
 },
 "egilim": {
 "egim": 0.53,
@@ -790,20 +790,20 @@
 "hucre_boylam": 40.625,
 "uzaklik_km": 13.7,
 "hucre_yon": "kuzeydoğu",
-"bugun": 16.74,
-"normal": 16.18,
-"anomali": 0.56,
-"normal_p10": 14.5,
-"normal_p90": 17.49,
-"sira": 15,
+"bugun": 16.12,
+"normal": 15.41,
+"anomali": 0.71,
+"normal_p10": 13.52,
+"normal_p90": 16.89,
+"sira": 16,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 18.3
+"yil": 2024,
+"deger": 17.82
 },
 "en_soguk": {
 "yil": 1993,
-"deger": 12.73
+"deger": 11.48
 },
 "egilim": {
 "egim": 0.55,
@@ -826,20 +826,20 @@
 "hucre_boylam": 41.375,
 "uzaklik_km": 4.7,
 "hucre_yon": "güneybatı",
-"bugun": 16.58,
-"normal": 16.22,
-"anomali": 0.36,
-"normal_p10": 14.64,
-"normal_p90": 17.63,
-"sira": 20,
+"bugun": 15.8,
+"normal": 15.47,
+"anomali": 0.33,
+"normal_p10": 13.56,
+"normal_p90": 16.87,
+"sira": 18,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 18.05
+"yil": 2024,
+"deger": 17.98
 },
 "en_soguk": {
 "yil": 1993,
-"deger": 12.51
+"deger": 12.17
 },
 "egilim": {
 "egim": 0.55,
@@ -862,20 +862,20 @@
 "hucre_boylam": 28.875,
 "uzaklik_km": 17.4,
 "hucre_yon": "güneybatı",
-"bugun": 15.59,
-"normal": 14.74,
-"anomali": 0.85,
-"normal_p10": 13.16,
-"normal_p90": 16.09,
-"sira": 11,
+"bugun": 15.26,
+"normal": 14.0,
+"anomali": 1.26,
+"normal_p10": 12.47,
+"normal_p90": 15.45,
+"sira": 9,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 17.74
+"yil": 2019,
+"deger": 16.96
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 10.68
+"yil": 1993,
+"deger": 11.54
 },
 "egilim": {
 "egim": 0.52,
@@ -898,20 +898,20 @@
 "hucre_boylam": 27.625,
 "uzaklik_km": 14.3,
 "hucre_yon": "güneydoğu",
-"bugun": 15.78,
-"normal": 14.93,
-"anomali": 0.85,
-"normal_p10": 13.37,
-"normal_p90": 16.25,
+"bugun": 15.18,
+"normal": 14.21,
+"anomali": 0.97,
+"normal_p10": 12.56,
+"normal_p90": 15.59,
 "sira": 10,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2019,
-"deger": 17.84
+"deger": 17.15
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 11.23
+"yil": 2011,
+"deger": 11.72
 },
 "egilim": {
 "egim": 0.49,
@@ -934,20 +934,20 @@
 "hucre_boylam": 29.125,
 "uzaklik_km": 12.8,
 "hucre_yon": "batı",
-"bugun": 15.58,
-"normal": 14.7,
-"anomali": 0.88,
-"normal_p10": 13.12,
-"normal_p90": 16.07,
+"bugun": 15.26,
+"normal": 13.97,
+"anomali": 1.29,
+"normal_p10": 12.49,
+"normal_p90": 15.4,
 "sira": 10,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 17.74
+"yil": 2019,
+"deger": 16.87
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 10.75
+"yil": 1993,
+"deger": 11.11
 },
 "egilim": {
 "egim": 0.51,
@@ -970,20 +970,20 @@
 "hucre_boylam": 28.875,
 "uzaklik_km": 0.7,
 "hucre_yon": "güneybatı",
-"bugun": 15.64,
-"normal": 14.7,
-"anomali": 0.94,
-"normal_p10": 13.13,
-"normal_p90": 15.98,
-"sira": 8,
+"bugun": 15.3,
+"normal": 13.97,
+"anomali": 1.33,
+"normal_p10": 12.27,
+"normal_p90": 15.47,
+"sira": 9,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2019,
-"deger": 17.53
+"deger": 16.91
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 10.73
+"deger": 11.73
 },
 "egilim": {
 "egim": 0.52,
@@ -1006,20 +1006,20 @@
 "hucre_boylam": 27.625,
 "uzaklik_km": 14.2,
 "hucre_yon": "batı",
-"bugun": 15.7,
-"normal": 15.06,
-"anomali": 0.64,
-"normal_p10": 13.5,
-"normal_p90": 16.41,
-"sira": 13,
+"bugun": 15.24,
+"normal": 14.33,
+"anomali": 0.91,
+"normal_p10": 12.64,
+"normal_p90": 15.74,
+"sira": 10,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2019,
-"deger": 17.9
+"deger": 17.45
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 11.34
+"yil": 2011,
+"deger": 11.76
 },
 "egilim": {
 "egim": 0.45,
@@ -1042,20 +1042,20 @@
 "hucre_boylam": 26.125,
 "uzaklik_km": 23.5,
 "hucre_yon": "batı",
-"bugun": 17.54,
-"normal": 16.74,
-"anomali": 0.8,
-"normal_p10": 15.52,
-"normal_p90": 17.95,
-"sira": 9,
+"bugun": 17.07,
+"normal": 16.37,
+"anomali": 0.7,
+"normal_p10": 15.26,
+"normal_p90": 17.48,
+"sira": 10,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 19.43
+"yil": 2025,
+"deger": 18.91
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 13.78
+"yil": 1982,
+"deger": 14.05
 },
 "egilim": {
 "egim": 0.28,
@@ -1078,20 +1078,20 @@
 "hucre_boylam": 25.875,
 "uzaklik_km": 7.5,
 "hucre_yon": "güney",
-"bugun": 17.62,
-"normal": 16.78,
-"anomali": 0.84,
-"normal_p10": 15.47,
-"normal_p90": 18.0,
-"sira": 9,
+"bugun": 17.06,
+"normal": 16.43,
+"anomali": 0.63,
+"normal_p10": 15.35,
+"normal_p90": 17.59,
+"sira": 11,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 19.5
+"deger": 19.04
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 13.83
+"yil": 1982,
+"deger": 14.09
 },
 "egilim": {
 "egim": 0.31,
@@ -1114,20 +1114,20 @@
 "hucre_boylam": 26.625,
 "uzaklik_km": 9.1,
 "hucre_yon": "kuzeybatı",
-"bugun": 18.67,
-"normal": 18.11,
-"anomali": 0.56,
-"normal_p10": 16.95,
-"normal_p90": 19.21,
+"bugun": 18.26,
+"normal": 17.79,
+"anomali": 0.47,
+"normal_p10": 16.68,
+"normal_p90": 18.83,
 "sira": 13,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 20.42
+"deger": 20.03
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 15.07
+"yil": 1982,
+"deger": 14.68
 },
 "egilim": {
 "egim": 0.35,
@@ -1150,20 +1150,20 @@
 "hucre_boylam": 26.625,
 "uzaklik_km": 12.7,
 "hucre_yon": "güneybatı",
-"bugun": 19.24,
-"normal": 18.53,
-"anomali": 0.71,
-"normal_p10": 17.34,
-"normal_p90": 19.52,
-"sira": 12,
+"bugun": 18.43,
+"normal": 18.24,
+"anomali": 0.19,
+"normal_p10": 17.12,
+"normal_p90": 19.19,
+"sira": 20,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 20.62
+"deger": 20.42
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 15.67
+"deger": 15.8
 },
 "egilim": {
 "egim": 0.37,
@@ -1186,20 +1186,20 @@
 "hucre_boylam": 26.875,
 "uzaklik_km": 22.8,
 "hucre_yon": "batı",
-"bugun": 19.2,
-"normal": 18.68,
-"anomali": 0.52,
-"normal_p10": 17.53,
-"normal_p90": 19.74,
-"sira": 11,
+"bugun": 18.37,
+"normal": 18.42,
+"anomali": -0.05,
+"normal_p10": 17.4,
+"normal_p90": 19.53,
+"sira": 23,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 20.79
+"deger": 20.57
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 15.99
+"deger": 15.73
 },
 "egilim": {
 "egim": 0.38,
@@ -1222,20 +1222,20 @@
 "hucre_boylam": 26.375,
 "uzaklik_km": 9.0,
 "hucre_yon": "kuzeydoğu",
-"bugun": 19.35,
-"normal": 18.71,
-"anomali": 0.64,
-"normal_p10": 17.53,
-"normal_p90": 19.76,
-"sira": 10,
+"bugun": 18.54,
+"normal": 18.43,
+"anomali": 0.11,
+"normal_p10": 17.28,
+"normal_p90": 19.41,
+"sira": 20,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 20.95
+"deger": 20.78
 },
 "en_soguk": {
 "yil": 1988,
-"deger": 15.93
+"deger": 16.15
 },
 "egilim": {
 "egim": 0.37,
@@ -1258,20 +1258,20 @@
 "hucre_boylam": 27.125,
 "uzaklik_km": 12.0,
 "hucre_yon": "batı",
-"bugun": 19.9,
-"normal": 19.16,
-"anomali": 0.74,
-"normal_p10": 18.13,
-"normal_p90": 20.12,
-"sira": 8,
+"bugun": 19.25,
+"normal": 18.91,
+"anomali": 0.34,
+"normal_p10": 18.04,
+"normal_p90": 19.7,
+"sira": 13,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 21.64
+"deger": 21.2
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 16.59
+"yil": 1982,
+"deger": 16.55
 },
 "egilim": {
 "egim": 0.4,
@@ -1294,20 +1294,20 @@
 "hucre_boylam": 27.375,
 "uzaklik_km": 9.3,
 "hucre_yon": "doğu",
-"bugun": 20.61,
-"normal": 19.8,
-"anomali": 0.81,
-"normal_p10": 18.74,
-"normal_p90": 20.92,
-"sira": 9,
+"bugun": 19.83,
+"normal": 19.54,
+"anomali": 0.29,
+"normal_p10": 18.62,
+"normal_p90": 20.54,
+"sira": 13,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 22.2
+"deger": 21.68
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 17.08
+"yil": 1981,
+"deger": 17.23
 },
 "egilim": {
 "egim": 0.43,
@@ -1330,20 +1330,20 @@
 "hucre_boylam": 27.375,
 "uzaklik_km": 11.6,
 "hucre_yon": "kuzeybatı",
-"bugun": 21.06,
-"normal": 20.2,
-"anomali": 0.86,
-"normal_p10": 19.1,
-"normal_p90": 21.34,
-"sira": 9,
+"bugun": 20.18,
+"normal": 19.9,
+"anomali": 0.28,
+"normal_p10": 18.94,
+"normal_p90": 20.9,
+"sira": 14,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 22.57
+"deger": 21.91
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 17.54
+"yil": 1981,
+"deger": 17.31
 },
 "egilim": {
 "egim": 0.43,
@@ -1366,20 +1366,20 @@
 "hucre_boylam": 27.625,
 "uzaklik_km": 12.0,
 "hucre_yon": "güneybatı",
-"bugun": 21.78,
-"normal": 21.07,
-"anomali": 0.71,
-"normal_p10": 19.95,
-"normal_p90": 22.12,
-"sira": 12,
+"bugun": 20.74,
+"normal": 20.67,
+"anomali": 0.07,
+"normal_p10": 19.71,
+"normal_p90": 21.73,
+"sira": 21,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 23.29
+"deger": 22.36
 },
 "en_soguk": {
 "yil": 1981,
-"deger": 18.48
+"deger": 17.73
 },
 "egilim": {
 "egim": 0.4,
@@ -1402,20 +1402,20 @@
 "hucre_boylam": 28.375,
 "uzaklik_km": 26.7,
 "hucre_yon": "güney",
-"bugun": 22.19,
-"normal": 21.49,
-"anomali": 0.7,
-"normal_p10": 20.29,
-"normal_p90": 22.61,
-"sira": 10,
+"bugun": 21.25,
+"normal": 21.07,
+"anomali": 0.18,
+"normal_p10": 20.06,
+"normal_p90": 22.1,
+"sira": 19,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 23.83
+"yil": 2020,
+"deger": 22.76
 },
 "en_soguk": {
-"yil": 1987,
-"deger": 19.19
+"yil": 1981,
+"deger": 18.56
 },
 "egilim": {
 "egim": 0.4,
@@ -1438,20 +1438,20 @@
 "hucre_boylam": 28.875,
 "uzaklik_km": 20.1,
 "hucre_yon": "batı",
-"bugun": 22.36,
-"normal": 21.68,
-"anomali": 0.68,
-"normal_p10": 20.41,
-"normal_p90": 22.77,
-"sira": 13,
+"bugun": 21.41,
+"normal": 21.26,
+"anomali": 0.15,
+"normal_p10": 20.08,
+"normal_p90": 22.37,
+"sira": 21,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 24.0
+"yil": 2020,
+"deger": 23.11
 },
 "en_soguk": {
-"yil": 1984,
-"deger": 19.31
+"yil": 1981,
+"deger": 19.05
 },
 "egilim": {
 "egim": 0.38,
@@ -1474,20 +1474,20 @@
 "hucre_boylam": 29.625,
 "uzaklik_km": 8.4,
 "hucre_yon": "güney",
-"bugun": 22.44,
-"normal": 21.68,
-"anomali": 0.76,
-"normal_p10": 20.42,
-"normal_p90": 22.82,
-"sira": 10,
+"bugun": 21.3,
+"normal": 21.22,
+"anomali": 0.08,
+"normal_p10": 19.96,
+"normal_p90": 22.26,
+"sira": 23,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 24.07
+"yil": 2020,
+"deger": 22.79
 },
 "en_soguk": {
-"yil": 1984,
-"deger": 19.04
+"yil": 2005,
+"deger": 19.28
 },
 "egilim": {
 "egim": 0.38,
@@ -1510,20 +1510,20 @@
 "hucre_boylam": 30.625,
 "uzaklik_km": 6.4,
 "hucre_yon": "kuzeydoğu",
-"bugun": 22.32,
-"normal": 21.87,
-"anomali": 0.45,
-"normal_p10": 20.59,
-"normal_p90": 22.91,
-"sira": 16,
+"bugun": 21.5,
+"normal": 21.37,
+"anomali": 0.13,
+"normal_p10": 20.13,
+"normal_p90": 22.4,
+"sira": 21,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 24.33
+"yil": 2020,
+"deger": 24.09
 },
 "en_soguk": {
 "yil": 1987,
-"deger": 19.91
+"deger": 19.41
 },
 "egilim": {
 "egim": 0.39,
@@ -1546,20 +1546,20 @@
 "hucre_boylam": 30.625,
 "uzaklik_km": 6.7,
 "hucre_yon": "batı",
-"bugun": 22.31,
-"normal": 21.98,
-"anomali": 0.33,
-"normal_p10": 20.81,
-"normal_p90": 22.96,
-"sira": 18,
+"bugun": 21.57,
+"normal": 21.48,
+"anomali": 0.09,
+"normal_p10": 20.19,
+"normal_p90": 22.44,
+"sira": 21,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 24.38
+"yil": 2020,
+"deger": 24.17
 },
 "en_soguk": {
-"yil": 1982,
-"deger": 20.01
+"yil": 1987,
+"deger": 19.82
 },
 "egilim": {
 "egim": 0.38,
@@ -1582,20 +1582,20 @@
 "hucre_boylam": 31.875,
 "uzaklik_km": 14.6,
 "hucre_yon": "kuzeybatı",
-"bugun": 22.67,
-"normal": 22.15,
-"anomali": 0.52,
-"normal_p10": 20.77,
-"normal_p90": 23.06,
-"sira": 13,
+"bugun": 21.87,
+"normal": 21.65,
+"anomali": 0.22,
+"normal_p10": 20.4,
+"normal_p90": 22.69,
+"sira": 21,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 24.81
+"yil": 2020,
+"deger": 23.55
 },
 "en_soguk": {
-"yil": 1981,
-"deger": 20.26
+"yil": 1988,
+"deger": 19.51
 },
 "egilim": {
 "egim": 0.37,
@@ -1618,20 +1618,20 @@
 "hucre_boylam": 32.875,
 "uzaklik_km": 6.9,
 "hucre_yon": "kuzeydoğu",
-"bugun": 22.84,
-"normal": 22.26,
-"anomali": 0.58,
-"normal_p10": 21.03,
-"normal_p90": 23.13,
-"sira": 12,
+"bugun": 22.06,
+"normal": 21.7,
+"anomali": 0.36,
+"normal_p10": 20.64,
+"normal_p90": 22.81,
+"sira": 15,
 "yil_sayisi": 46,
 "en_sicak": {
-"yil": 2023,
-"deger": 24.83
+"yil": 2020,
+"deger": 24.16
 },
 "en_soguk": {
-"yil": 1984,
-"deger": 20.31
+"yil": 1988,
+"deger": 19.9
 },
 "egilim": {
 "egim": 0.36,
@@ -1654,20 +1654,20 @@
 "hucre_boylam": 34.625,
 "uzaklik_km": 19.5,
 "hucre_yon": "güney",
-"bugun": 22.42,
-"normal": 22.34,
-"anomali": 0.08,
-"normal_p10": 20.98,
-"normal_p90": 23.28,
-"sira": 21,
+"bugun": 21.82,
+"normal": 21.75,
+"anomali": 0.07,
+"normal_p10": 20.63,
+"normal_p90": 22.79,
+"sira": 24,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 24.75
+"deger": 23.75
 },
 "en_soguk": {
-"yil": 1993,
-"deger": 20.49
+"yil": 1982,
+"deger": 19.43
 },
 "egilim": {
 "egim": 0.37,
@@ -1690,20 +1690,20 @@
 "hucre_boylam": 35.375,
 "uzaklik_km": 21.7,
 "hucre_yon": "güney",
-"bugun": 22.74,
-"normal": 22.47,
-"anomali": 0.27,
-"normal_p10": 21.24,
-"normal_p90": 23.43,
-"sira": 15,
+"bugun": 22.12,
+"normal": 21.88,
+"anomali": 0.24,
+"normal_p10": 20.72,
+"normal_p90": 22.96,
+"sira": 17,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 25.06
+"deger": 23.93
 },
 "en_soguk": {
-"yil": 1988,
-"deger": 20.2
+"yil": 1982,
+"deger": 19.1
 },
 "egilim": {
 "egim": 0.39,
@@ -1726,20 +1726,20 @@
 "hucre_boylam": 36.125,
 "uzaklik_km": 5.6,
 "hucre_yon": "kuzeybatı",
-"bugun": 22.57,
-"normal": 22.34,
-"anomali": 0.23,
-"normal_p10": 21.06,
-"normal_p90": 23.42,
-"sira": 16,
+"bugun": 22.06,
+"normal": 21.67,
+"anomali": 0.39,
+"normal_p10": 20.34,
+"normal_p90": 22.79,
+"sira": 13,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 24.95
+"deger": 23.55
 },
 "en_soguk": {
 "yil": 1982,
-"deger": 19.47
+"deger": 18.35
 },
 "egilim": {
 "egim": 0.39,
@@ -1762,20 +1762,20 @@
 "hucre_boylam": 35.875,
 "uzaklik_km": 7.0,
 "hucre_yon": "kuzeybatı",
-"bugun": 22.84,
-"normal": 22.59,
-"anomali": 0.25,
-"normal_p10": 21.22,
-"normal_p90": 23.57,
-"sira": 15,
+"bugun": 22.36,
+"normal": 21.97,
+"anomali": 0.39,
+"normal_p10": 20.83,
+"normal_p90": 23.08,
+"sira": 14,
 "yil_sayisi": 46,
 "en_sicak": {
 "yil": 2023,
-"deger": 25.14
+"deger": 23.95
 },
 "en_soguk": {
 "yil": 1982,
-"deger": 20.34
+"deger": 19.19
 },
 "egilim": {
 "egim": 0.37,
